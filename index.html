@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11100f">
+  <meta name="description" content="Литературный проект о романе Сюзанны Коллинз «Голодные игры».">
+  <title>Голодные игры — читательский проект</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Шапка и навигация по разделам литературного проекта. -->
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Голодные игры — наверх">
+      <span class="brand__mark" aria-hidden="true">12</span>
+      <span class="brand__name">АРХИВ<br><b>ПАНЕМА</b></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-toggle__label">Меню</span>
+      <span class="menu-toggle__icon" aria-hidden="true"></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Основное меню">
+      <a href="#book">О романе</a>
+      <a href="#world">Панем</a>
+      <a href="#themes">Темы</a>
+      <a href="#trailer">Экранизация</a>
+      <a href="#contact">Обратная связь</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Первый экран: название, автор и авторская иллюстрация арены. -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="signal-dot" aria-hidden="true"></span> Литературный проект · антиутопия</p>
+          <h1 id="hero-title">ГОЛОДНЫЕ<br><em>ИГРЫ</em></h1>
+          <p class="hero__meta">Сюзанна Коллинз <span>·</span> роман, 2008</p>
+          <p class="hero__lead">История о мире, где зрелище становится инструментом власти, а личный выбор способен изменить правила игры.</p>
+          <div class="hero__actions">
+            <a class="button button--red" href="#book">Исследовать роман <span aria-hidden="true">↓</span></a>
+            <a class="quiet-link" href="#themes">О чём эта история</a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <img src="arena.svg" alt="Авторская абстрактная схема арены с концентрическими кругами и красной отметкой">
+          <figcaption><span>АРХИВНЫЙ ЛИСТ</span><span>№ 074 / ПАНЕМ</span></figcaption>
+        </figure>
+        <div class="hero__serial" aria-hidden="true">DISTRICT 12 <span>—</span> READING FILE 01</div>
+      </div>
+    </section>
+
+    <!-- Краткое оригинальное описание книги и сведения об издании. -->
+    <section class="book-section section-shell" id="book" aria-labelledby="book-title">
+      <div class="section-label"><span>01</span><span>КНИГА</span></div>
+      <div class="book-layout">
+        <div>
+          <p class="eyebrow eyebrow--dark">Точка входа</p>
+          <h2 class="section-title" id="book-title">Мир, который<br><em>смотрит.</em></h2>
+        </div>
+        <div class="book-copy">
+          <p class="book-copy__lead">В центре романа — Китнисс Эвердин, жительница Дистрикта 12. Её участие в жестоком телевизионном состязании превращает личную борьбу за жизнь в событие, за которым наблюдает вся страна.</p>
+          <p>Сюзанна Коллинз соединяет динамику приключения с вопросами о власти, неравенстве и цене публичного образа. Это история не только о выживании, но и о том, кто управляет рассказом — участники или зрители.</p>
+          <dl class="book-facts">
+            <div><dt>Автор</dt><dd>Сюзанна Коллинз</dd></div>
+            <div><dt>Первая публикация</dt><dd>2008</dd></div>
+            <div><dt>Жанр</dt><dd>Антиутопия · фантастика</dd></div>
+            <div><dt>Цикл</dt><dd>Трилогия</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="book-run">
+        <span>01 / Голодные игры</span>
+        <span>02 / И вспыхнет пламя</span>
+        <span>03 / Сойка-пересмешница</span>
+        <span class="book-run__date">2008—2010</span>
+      </div>
+    </section>
+
+    <!-- Контекст мира романа: Капитолий, дистрикты и механизм зрелища. -->
+    <section class="world-section" id="world" aria-labelledby="world-title">
+      <div class="world-section__inner section-shell">
+        <div class="world-copy">
+          <div class="section-label section-label--light"><span>02</span><span>КОНТЕКСТ</span></div>
+          <p class="eyebrow">Панем · устройство мира</p>
+          <h2 class="section-title section-title--light" id="world-title">Страна,<br>разделённая<br><em>на роли.</em></h2>
+          <p>Капитолий задаёт правила, дистрикты живут в разных условиях, а ежегодное состязание превращено в общенациональное шоу. В этой системе даже взгляд камеры становится частью контроля.</p>
+          <a class="button button--outline" href="#themes">Читать о темах <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="district-board" aria-label="Схема условного устройства Панема">
+          <div class="district-board__top"><span>СИСТЕМА НАБЛЮДЕНИЯ</span><span>12 / 12</span></div>
+          <div class="district-board__ring">
+            <span class="district-board__center">ПАНЕМ</span>
+            <span class="district district--one">01</span>
+            <span class="district district--two">02</span>
+            <span class="district district--three">03</span>
+            <span class="district district--four">04</span>
+            <span class="district district--five">05</span>
+            <span class="district district--six">06</span>
+            <span class="district district--seven">07</span>
+            <span class="district district--eight">08</span>
+            <span class="district district--nine">09</span>
+            <span class="district district--ten">10</span>
+            <span class="district district--eleven">11</span>
+            <span class="district district--twelve">12</span>
+          </div>
+          <div class="district-board__bottom"><span>АРХИВНЫЙ МАКЕТ</span><span>СЕКТОР / 12</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Краткий читательский разбор ключевых идей без цитат из книги. -->
+    <section class="themes-section section-shell" id="themes" aria-labelledby="themes-title">
+      <div class="section-label"><span>03</span><span>ЧИТАТЕЛЬСКИЙ РАЗБОР</span></div>
+      <div class="themes-heading">
+        <div>
+          <p class="eyebrow eyebrow--dark">Три оптики</p>
+          <h2 class="section-title" id="themes-title">Что остаётся<br><em>за кадром?</em></h2>
+        </div>
+        <p>Роман предлагает смотреть не только на арену, но и на механизмы, которые сделали её возможной.</p>
+      </div>
+      <div class="theme-grid">
+        <article class="theme-card">
+          <span class="theme-card__number">01</span>
+          <h3>Зрелище и контроль</h3>
+          <p>Публичная трансляция превращает чужую опасность в развлечение и помогает власти управлять вниманием.</p>
+          <span class="theme-card__symbol" aria-hidden="true">◉</span>
+        </article>
+        <article class="theme-card theme-card--red">
+          <span class="theme-card__number">02</span>
+          <h3>Неравенство</h3>
+          <p>Различия между центром и дистриктами видны не только в достатке, но и в том, у кого есть право выбирать.</p>
+          <span class="theme-card__symbol" aria-hidden="true">↗</span>
+        </article>
+        <article class="theme-card">
+          <span class="theme-card__number">03</span>
+          <h3>Солидарность</h3>
+          <p>Взаимная поддержка становится способом сохранить человечность там, где правила подталкивают к одиночеству.</p>
+          <span class="theme-card__symbol" aria-hidden="true">✳</span>
+        </article>
+      </div>
+      <p class="themes-note">Вопрос для обсуждения: может ли человек остаться собой, когда за каждым его действием наблюдают?</p>
+    </section>
+
+    <!-- Официальный трейлер фильма с внешней ссылкой на источник. -->
+    <section class="trailer-section" id="trailer" aria-labelledby="trailer-title">
+      <div class="trailer-section__inner section-shell">
+        <div class="section-heading">
+          <div class="section-label section-label--light"><span>04</span><span>ЭКРАНИЗАЦИЯ</span></div>
+          <div class="trailer-heading">
+            <div>
+              <p class="eyebrow">Книга и кино</p>
+              <h2 class="section-title section-title--light" id="trailer-title">История<br><em>на экране.</em></h2>
+            </div>
+            <a class="quiet-link quiet-link--light" href="#trailer-video">Смотреть трейлер <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="video-frame">
+          <video id="trailer-video" controls preload="metadata" playsinline>
+            <source src="трейлер/hunger-games-trailer-mp3.mp4" type="video/mp4">
+            Ваш браузер не поддерживает воспроизведение видео.
+          </video>
+        </div>
+        <p class="video-caption">Русский трейлер фильма · локальный файл проекта</p>
+      </div>
+    </section>
+
+    <!-- Форма обратной связи с проверкой имени, телефона, почты и сообщения. -->
+    <section class="contact-section section-shell" id="contact" aria-labelledby="contact-title">
+      <div class="contact-intro">
+        <div class="section-label"><span>05</span><span>ОБРАТНАЯ СВЯЗЬ</span></div>
+        <p class="eyebrow eyebrow--dark">Обсудим прочитанное</p>
+        <h2 class="section-title" id="contact-title">Твой взгляд<br><em>на историю.</em></h2>
+        <p>Поделись впечатлением или оставь вопрос для читательского обсуждения.</p>
+      </div>
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-grid">
+          <label class="field">
+            <span>Имя</span>
+            <input name="firstName" type="text" autocomplete="given-name" required minlength="2" maxlength="50">
+            <small class="field-error" aria-live="polite"></small>
+          </label>
+          <label class="field">
+            <span>Фамилия</span>
+            <input name="lastName" type="text" autocomplete="family-name" required minlength="2" maxlength="50">
+            <small class="field-error" aria-live="polite"></small>
+          </label>
+          <label class="field">
+            <span>Номер телефона</span>
+            <input name="phone" type="tel" autocomplete="tel" required maxlength="20" placeholder="+7 900 000-00-00">
+            <small class="field-error" aria-live="polite"></small>
+          </label>
+          <label class="field">
+            <span>Электронная почта</span>
+            <input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="name@example.com">
+            <small class="field-error" aria-live="polite"></small>
+          </label>
+          <label class="field field--wide">
+            <span>Сообщение</span>
+            <textarea name="message" rows="4" required minlength="10" maxlength="1000" placeholder="Напиши не менее 10 символов"></textarea>
+            <small class="field-error" aria-live="polite"></small>
+          </label>
+        </div>
+        <div class="form-actions">
+          <button class="button button--red" type="submit">Отправить сообщение <span aria-hidden="true">→</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </div>
+        <p class="form-note">После проверки откроется почтовое приложение с заполненным письмом. Нажмите «Отправить» в приложении, чтобы передать сообщение.</p>
+      </form>
+    </section>
+  </main>
+
+  <!-- Подвал с названием проекта и быстрым возвратом к началу страницы. -->
+  <footer class="site-footer">
+    <a class="brand" href="#top" aria-label="Вернуться наверх">
+      <span class="brand__mark" aria-hidden="true">12</span>
+      <span class="brand__name">АРХИВ<br><b>ПАНЕМА</b></span>
+    </a>
+    <p>Читательский проект по роману Сюзанны Коллинз</p>
+    <a class="footer-top" href="#top">Наверх ↑</a>
+  </footer>
+</body>
+</html>

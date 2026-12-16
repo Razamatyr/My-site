@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 780" role="img" aria-labelledby="title description">
+  <title id="title">Арена Панема</title>
+  <desc id="description">Абстрактный редакционный чертёж арены: концентрические кольца, секторные линии и красная отметка.</desc>
+  <defs>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#d82c35" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#d82c35" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#f0ece4" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="720" height="780" fill="#171513"/>
+  <rect width="720" height="780" fill="url(#grid)"/>
+  <circle cx="360" cy="370" r="290" fill="url(#glow)"/>
+  <circle cx="360" cy="370" r="258" fill="none" stroke="#f0ece4" stroke-opacity=".36"/>
+  <circle cx="360" cy="370" r="222" fill="none" stroke="#d82c35" stroke-width="2"/>
+  <circle cx="360" cy="370" r="178" fill="none" stroke="#f0ece4" stroke-opacity=".34" stroke-dasharray="2 8"/>
+  <circle cx="360" cy="370" r="128" fill="none" stroke="#f0ece4" stroke-opacity=".25"/>
+  <circle cx="360" cy="370" r="74" fill="none" stroke="#d82c35" stroke-opacity=".8"/>
+  <path d="M360 82v576M72 370h576M156 166l408 408M564 166 156 574" stroke="#f0ece4" stroke-opacity=".2"/>
+  <path d="M360 110 429 316 593 370 409 419 360 630 315 414 121 370 314 322Z" fill="none" stroke="#f0ece4" stroke-opacity=".34" stroke-width="1.5"/>
+  <path d="m360 370 130-146m-130 146 177 54m-177-54-16 185m16-185-171 0" fill="none" stroke="#d82c35" stroke-width="2"/>
+  <circle cx="360" cy="370" r="11" fill="#ef6b4c"/>
+  <circle cx="490" cy="224" r="7" fill="#ef6b4c"/>
+  <circle cx="537" cy="424" r="6" fill="#d82c35"/>
+  <circle cx="344" cy="555" r="5" fill="#f0ece4"/>
+  <path d="M360 52v30m0 576v30M42 370h30m576 0h30" stroke="#ef6b4c" stroke-width="3"/>
+  <text x="54" y="730" fill="#f0ece4" font-family="Arial, sans-serif" font-size="12" letter-spacing="4">PANEM / ARENA STUDY</text>
+  <text x="667" y="730" fill="#ef6b4c" font-family="Arial, sans-serif" font-size="12" letter-spacing="3" text-anchor="end">074</text>
+  <text x="54" y="54" fill="#ef6b4c" font-family="Arial, sans-serif" font-size="10" letter-spacing="3">DISTRICT 12 · FIELD NOTES</text>
+</svg>
